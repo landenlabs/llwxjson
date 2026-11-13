@@ -17,6 +17,8 @@
 # llwxjson
 ### Parse weather JSON, convert absolute times to be relative to now, and emit JSON.
 
+[![Build status](https://github.com/landenlabs/llwxjson/actions/workflows/build.yml/badge.svg)](https://github.com/landenlabs/llwxjson/actions/workflows/build.yml)
+
 ### Builds
 * OSX (M3)     Provided Xcode project (`llwxjson.xcodeproj`)
 * Windows/DOS  Provided Visual Studio solution (`llwxjson-ms/`)
