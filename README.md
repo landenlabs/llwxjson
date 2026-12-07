@@ -69,3 +69,12 @@ Use: llwxjson [options] file
    setenv QUERY_STRING /path/wxjson.json
 </pre>
 [Top](#top)
+
+### Install on Windows (signed release)
+
+Download `llwxjson-<version>-x64.zip` from the [release](https://github.com/landenlabs/llwxjson/releases),
+unblock it, extract it, and run `powershell -ExecutionPolicy Bypass -File .\install-msix.ps1`.
+`llwxjson.exe` and its MSIX package are signed with a self-signed `CN=LanDen Labs` certificate, which
+the script trusts with one UAC prompt. The package puts the `llwxjson` command on your PATH.
+`uninstall-msix.ps1` removes it again. See [how-to-install.md](how-to-install.md);
+`scripts\build-dist.ps1` builds the signed zip locally.
