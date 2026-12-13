@@ -16,7 +16,7 @@
 #else
 #include <unistd.h>
 #endif
-#define VERSION "v6.05.26"
+#define VERSION "v6.12.10"
 
 #include <iostream>
 #include <fstream>

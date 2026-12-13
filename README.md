@@ -1,8 +1,8 @@
 ﻿<table border="0">
   <tr>
     <td>
-      <!-- VERSION -->v6.05.26<br>
-      <!-- DATE -->27-May-2026<br>
+      <!-- VERSION -->v6.12.10<br>
+      <!-- DATE -->13-Dec-2026<br>
       macOS / Linux / Windows<br>
       <a href="https://landenlabs.com">Home</a>
     </td>
@@ -54,7 +54,7 @@ setenv QUERY_STRING site=/path/wxjson.json ; llwxjson
 
 ### Help Banner:
 <pre>
-llwxjson  Dennis Lang <!-- VERSION -->v6.05.26
+llwxjson  Dennis Lang <!-- VERSION -->v6.12.10
 
 Des: Make weather times relative to now
 Use: llwxjson [options] file
